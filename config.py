@@ -4,7 +4,7 @@ import os
 BASE_DIR = os.path.dirname(os.path.abspath(__file__))
 CONFIG_JSON_PATH = os.path.join(BASE_DIR, 'game_config.json')
 
-DB_TYPE = os.environ.get('QUIZGO_DB_TYPE', 'mysql')  # 'sqlite' 或 'mysql'
+DB_TYPE = os.environ.get('QUIZGO_DB_TYPE', 'sqlite')
 SQLITE_PATH = os.environ.get('QUIZGO_SQLITE_PATH', os.path.join(BASE_DIR, 'quizgo.db'))
 
 MYSQL_CONFIG = {
